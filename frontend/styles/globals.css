@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --surface-cream: #faf6f1;
+  --surface-card: #ffffff;
+  --ink-espresso: #1f1610;
+  --ink-muted: #6b584b;
+  --accent-roast: #7c4a27;
+}
+
+body {
+  background-color: var(--surface-cream);
+  color: var(--ink-espresso);
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}

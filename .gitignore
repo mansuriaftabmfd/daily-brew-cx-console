@@ -2,6 +2,9 @@
 .env
 .env.local
 .env.*.local
+.env.development
+.env.production
+.env.test
 !.env.example
 
 # Node / Next.js
@@ -9,6 +12,7 @@ frontend/node_modules/
 frontend/.next/
 frontend/out/
 frontend/coverage/
+frontend/*.tsbuildinfo
 
 # Python
 backend/.venv/
@@ -30,7 +34,11 @@ Thumbs.db
 # Local working material
 data/*
 !data/.gitkeep
+!data/*.csv
 ai-logs/*
 !ai-logs/.gitkeep
+!ai-logs/*.md
+!ai-logs/*.json
+!ai-logs/*.txt
 artifacts/*
 !artifacts/.gitkeep
