@@ -1,0 +1,61 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500011,2026-12-13T12:12:25,email,Following up again on my delayed Cold Brew shipment!,open
+T504,9876510183,2026-12-12T12:12:25,whatsapp,Mera order kab tak deliver hoga?,open
+T505,9876510077,2026-12-07T13:12:25,whatsapp,Mera order kab tak deliver hoga?,open
+T506,9876510293,2026-12-10T04:12:25,web,"My bottle arrived damaged, please help with replacement.",open
+T507,9876510186,2026-12-11T06:12:25,whatsapp,Where is my order? Tracking has not moved.,open
+T508,9876510271,2026-12-10T12:12:25,email,Can you share the courier AWB for my recent coffee order?,open
+T509,9876500022,2026-12-12T02:12:25,web,"My bottle arrived damaged, please help with replacement.",open
+T510,9876510149,2026-12-07T23:12:25,email,Can you share the courier AWB for my recent coffee order?,open
+T511,9876510049,2026-12-11T21:12:25,whatsapp,Where is my order? Tracking has not moved.,open
+T512,9876510127,2026-12-12T11:12:25,web,"My bottle arrived damaged, please help with replacement.",open
+T513,9876510294,2026-12-08T06:12:25,web,"My bottle arrived damaged, please help with replacement.",open
+T514,9876510059,2026-12-13T12:12:25,whatsapp,Where is my order? Tracking has not moved.,open
+T515,9876510142,2026-12-09T06:12:25,whatsapp,Where is my order? Tracking has not moved.,open
+T516,9876510183,2026-12-12T23:12:25,web,"My bottle arrived damaged, please help with replacement.",open
+T517,9876510309,2026-12-08T14:12:25,email,Can you share the courier AWB for my recent coffee order?,open
+T518,9876500033,2026-12-08T02:12:25,whatsapp,Where is my order? Tracking has not moved.,open
+T519,9876510186,2026-12-12T04:12:25,whatsapp,Mera order kab tak deliver hoga?,open
+T520,9876510343,2026-12-09T14:12:25,web,"My bottle arrived damaged, please help with replacement.",open
+T521,9876510228,2026-12-07T23:12:25,email,Please confirm refund status for my returned parcel.,open
+T522,9876510149,2026-12-10T02:12:25,web,"My bottle arrived damaged, please help with replacement.",open
+T523,9876510200,2026-12-07T12:12:25,whatsapp,Need to check delivery status before weekend.,open
+T524,9876510035,2026-12-12T14:12:25,email,Please confirm refund status for my returned parcel.,open
+T525,9876510294,2026-12-07T23:12:25,web,"My bottle arrived damaged, please help with replacement.",open
+T526,9876510172,2026-12-08T21:12:25,whatsapp,Where is my order? Tracking has not moved.,open
+T527,9876510318,2026-12-11T05:12:25,whatsapp,Mera order kab tak deliver hoga?,open
+T528,9876510183,2026-12-13T12:12:25,web,"My bottle arrived damaged, please help with replacement.",open
+T529,9876510346,2026-12-09T04:12:25,whatsapp,Mera order kab tak deliver hoga?,open
+T530,9876510014,2026-12-07T00:12:25,whatsapp,Where is my order? Tracking has not moved.,open
+T531,9876510186,2026-12-08T08:12:25,whatsapp,Mera order kab tak deliver hoga?,open
+T532,9876510104,2026-12-09T13:12:25,email,Can you share the courier AWB for my recent coffee order?,open
+T533,9876510162,2026-12-08T08:12:25,web,"My bottle arrived damaged, please help with replacement.",open
+T534,9876510149,2026-12-08T02:12:25,whatsapp,Mera order kab tak deliver hoga?,open
+T535,9876510085,2026-12-08T03:12:25,whatsapp,Where is my order? Tracking has not moved.,open
+T536,9876510242,2026-12-13T00:12:25,web,"My bottle arrived damaged, please help with replacement.",closed
+T537,9876510294,2026-12-12T10:12:25,whatsapp,Need to check delivery status before weekend.,closed
+T538,9876510298,2026-12-12T14:12:25,whatsapp,Where is my order? Tracking has not moved.,closed
+T539,9876510072,2026-12-09T07:12:25,whatsapp,Need to check delivery status before weekend.,closed
+T540,9876510183,2026-12-10T12:12:25,web,"My bottle arrived damaged, please help with replacement.",closed
+T541,9876510015,2026-12-08T05:12:25,email,Please confirm refund status for my returned parcel.,closed
+T542,9876510150,2026-12-09T00:12:25,web,"My bottle arrived damaged, please help with replacement.",closed
+T543,9876510186,2026-12-13T04:12:25,whatsapp,Where is my order? Tracking has not moved.,closed
+T544,9876510165,2026-12-11T13:12:25,whatsapp,Where is my order? Tracking has not moved.,closed
+T545,9876510075,2026-12-13T08:12:25,web,"My bottle arrived damaged, please help with replacement.",closed
+T546,9876510149,2026-12-07T22:12:25,whatsapp,Need to check delivery status before weekend.,closed
+T547,9876510018,2026-12-07T21:12:25,web,"My bottle arrived damaged, please help with replacement.",closed
+T548,9876510207,2026-12-08T07:12:25,email,Can you share the courier AWB for my recent coffee order?,closed
+T549,9876510294,2026-12-13T10:12:25,whatsapp,Where is my order? Tracking has not moved.,closed
+T550,9876510021,2026-12-08T14:12:25,web,"My bottle arrived damaged, please help with replacement.",closed
+T551,9876510315,2026-12-09T13:12:25,web,"My bottle arrived damaged, please help with replacement.",closed
+T552,9876510183,2026-12-08T10:12:25,email,Can you share the courier AWB for my recent coffee order?,closed
+T553,9876510331,2026-12-12T13:12:25,whatsapp,Where is my order? Tracking has not moved.,closed
+T554,9876510125,2026-12-07T11:12:25,whatsapp,Mera order kab tak deliver hoga?,closed
+T555,9876510186,2026-12-09T09:12:25,web,"My bottle arrived damaged, please help with replacement.",closed
+T556,9876510236,2026-12-13T11:12:25,email,Please confirm refund status for my returned parcel.,closed
+T557,9876510048,2026-12-10T07:12:25,whatsapp,Where is my order? Tracking has not moved.,closed
+T558,9876510149,2026-12-07T08:12:25,whatsapp,Where is my order? Tracking has not moved.,closed
+T559,9876510074,2026-12-11T02:12:25,web,"My bottle arrived damaged, please help with replacement.",closed
+T560,9876510020,2026-12-12T21:12:25,whatsapp,Mera order kab tak deliver hoga?,closed

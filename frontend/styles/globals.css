@@ -1,17 +1,26 @@
 @import "tailwindcss";
 
 :root {
-  --surface-cream: #faf6f1;
-  --surface-card: #ffffff;
-  --ink-espresso: #1f1610;
-  --ink-muted: #6b584b;
-  --accent-roast: #7c4a27;
+  --db-sidebar: #251b17;
+  --db-espresso: #3b2923;
+  --db-accent: #b77945;
+  --db-cream: #faf7f2;
+  --db-card: #ffffff;
+  --db-beige: #f0e8df;
+  --db-text-primary: #302722;
+  --db-text-secondary: #81766e;
+  --db-success: #26845b;
+  --db-warning: #d99a32;
+  --db-danger: #d9534f;
+  --db-border: #e7ddd2;
 }
 
 body {
-  background-color: var(--surface-cream);
-  color: var(--ink-espresso);
+  background-color: var(--db-cream);
+  color: var(--db-text-primary);
   font-family:
+    "Inter",
+    "Manrope",
     ui-sans-serif,
     system-ui,
     -apple-system,
@@ -19,4 +28,31 @@ body {
     "Segoe UI",
     Roboto,
     sans-serif;
+}
+
+html.reduce-motion *,
+html.reduce-motion *::before,
+html.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+/* Subtle scrollbar styling for enterprise panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d6c9bc;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b7a697;
 }

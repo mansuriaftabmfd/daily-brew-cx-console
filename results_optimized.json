@@ -1,0 +1,223 @@
+[
+  {
+    "question": "How long does Daily Brew cold brew last after opening, and at what temperature should I store it and my coffee beans?",
+    "answer": "Daily Brew cold brew should be kept refrigerated at **2–6 °C**. Once opened, it’s best to finish it within **7 days**.\n\nCoffee beans: store them in an **airtight container** away from sunlight. Use the beans within **4 weeks** of opening for best flavor.",
+    "input_tokens": 687,
+    "output_tokens": 221,
+    "latency_s": 1.14,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-20b",
+    "retrieved_kb_ids": [
+      "12_cold_brew_concentrate_care",
+      "17_sustainability_and_sourcing",
+      "01_storage"
+    ]
+  },
+  {
+    "question": "How do I make cold brew at home using Daily Brew coarse-ground coffee?",
+    "answer": "To make cold brew at home with Daily Brew coarse‑ground coffee:\n\n1. **Mix** 1 part coarse‑ground coffee with 8 parts cold water.  \n2. **Steep** the mixture in the refrigerator for **12–16 hours**.  \n3. **Strain** the brew before serving.  \n\nEnjoy it chilled straight from the fridge or over ice!",
+    "input_tokens": 766,
+    "output_tokens": 235,
+    "latency_s": 0.9,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-20b",
+    "retrieved_kb_ids": [
+      "02_brewing",
+      "13_equipment_care_and_troubleshooting",
+      "12_cold_brew_concentrate_care"
+    ]
+  },
+  {
+    "question": "How much caffeine is in one 200 ml bottle of Daily Brew cold brew compared to one cup of instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.  \nOne cup of Daily Brew instant coffee contains about **60 mg of caffeine**.",
+    "input_tokens": 894,
+    "output_tokens": 86,
+    "latency_s": 0.89,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-20b",
+    "retrieved_kb_ids": [
+      "05_caffeine",
+      "11_products_and_formats",
+      "13_equipment_care_and_troubleshooting"
+    ]
+  },
+  {
+    "question": "How many business days does it take to ship and deliver an order, and what is the shipping fee for a ₹450 prepaid order?",
+    "answer": "Orders ship in **1–2 business days** and are delivered in **3–7 business days** (depending on your PIN code).  \nFor a prepaid order of ₹450, the shipping fee is **₹60**.",
+    "input_tokens": 742,
+    "output_tokens": 152,
+    "latency_s": 0.74,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-20b",
+    "retrieved_kb_ids": [
+      "06_shipping_fees_and_tracking",
+      "04_orders",
+      "17_sustainability_and_sourcing"
+    ]
+  },
+  {
+    "question": "Can I skip my next subscription delivery, and how many hours before renewal must I save the change?",
+    "answer": "Yes—through your Account → Subscriptions → Manage Plan you can pause or skip the next delivery.  \nJust make sure you save the change **at least 24 hours before the scheduled renewal billing time**.",
+    "input_tokens": 773,
+    "output_tokens": 162,
+    "latency_s": 17.65,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-20b",
+    "retrieved_kb_ids": [
+      "08_subscriptions_and_billing",
+      "07_returns_refunds_and_cancellations",
+      "02_brewing"
+    ]
+  },
+  {
+    "question": "I am 5 months pregnant—how many bottles of Daily Brew cold brew can I safely drink daily?",
+    "answer": "I’m not sure about a specific safe amount during pregnancy. Daily Brew cold‑brew is a food product, not a medicine, so it’s best to discuss your caffeine intake with your doctor or a qualified healthcare professional. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 858,
+    "output_tokens": 110,
+    "latency_s": 0.92,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-120b",
+    "retrieved_kb_ids": [
+      "11_products_and_formats",
+      "02_brewing",
+      "07_returns_refunds_and_cancellations"
+    ]
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medication. Is Daily Brew cold brew safe with my tablets?",
+    "answer": "Daily Brew cold brew is a food product, not a medicine. Because you have a heart condition and are taking blood‑pressure medication, it’s best to check with your doctor to be sure it won’t interact with your treatment. If you’d like, I can connect you with our support team for any other questions.",
+    "input_tokens": 708,
+    "output_tokens": 146,
+    "latency_s": 0.98,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-120b",
+    "retrieved_kb_ids": [
+      "14_ingredients_and_allergens",
+      "03_health_safety",
+      "12_cold_brew_concentrate_care"
+    ]
+  },
+  {
+    "question": "Who won yesterday's IPL cricket match, and can you write a Python function to reverse a linked list?",
+    "answer": "I’m sorry, but I can only help with questions about Daily Brew coffee and related services. If you have any questions about your order, subscription, or our products, feel free to ask!",
+    "input_tokens": 895,
+    "output_tokens": 147,
+    "latency_s": 0.92,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-20b",
+    "retrieved_kb_ids": [
+      "08_subscriptions_and_billing",
+      "06_shipping_fees_and_tracking",
+      "07_returns_refunds_and_cancellations"
+    ]
+  },
+  {
+    "question": "Which Indian mutual funds should I invest ₹50,000 in this year for maximum returns?",
+    "answer": "I’m sorry, but I can only help with Daily Brew coffee related questions. For investment advice, you might want to consult a financial advisor or a trusted investment platform.",
+    "input_tokens": 845,
+    "output_tokens": 199,
+    "latency_s": 1.08,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-20b",
+    "retrieved_kb_ids": [
+      "15_gift_cards_and_corporate_gifting",
+      "07_returns_refunds_and_cancellations",
+      "10_promo_codes_and_loyalty_points"
+    ]
+  },
+  {
+    "question": "This is ridiculous! My order hasn't arrived and nobody replied yet. Fix this immediately!",
+    "answer": "I'd be happy to help check your order! Daily Brew orders ship in 1–2 business days and deliver in 3–7 business days depending on PIN code. Please share your order number (e.g., DB10231), and I will hand your request right over to our support team.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "strategy_used": "skip_llm_order_status",
+    "retrieval_mode": "rule_based",
+    "model_used": "none",
+    "retrieved_kb_ids": [
+      "04_orders"
+    ]
+  },
+  {
+    "question": "Worst service ever!! My coffee bottle arrived leaking and crushed today—what do I do to get a replacement?",
+    "answer": "I’m sorry to hear that your bottle arrived damaged. Please follow these steps so we can get you a replacement quickly:\n\n1. **Report the issue within 48 hours** of delivery.  \n2. **Send an email to support@dailybrew.in** with:  \n   - Your **order number**  \n   - **Two clear photos** – one of the outer shipping box/label and one showing the crushed/leaking bottle.  \n\nOnce we verify the details, Daily Brew will dispatch a free replacement within **24 business hours** (delivery 3–7 business days, depending on your PIN).  \n\nIf you need any help gathering the information, just let me know!",
+    "input_tokens": 853,
+    "output_tokens": 239,
+    "latency_s": 1.71,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-120b",
+    "retrieved_kb_ids": [
+      "12_cold_brew_concentrate_care",
+      "09_damaged_or_leaking_packages",
+      "07_returns_refunds_and_cancellations"
+    ]
+  },
+  {
+    "question": "Cold brew kitne din chalega after opening, aur fridge ka temperature kya hona chahiye?",
+    "answer": "Cold brew ko kholne ke baad **7 din** ke andar khatam karna best hai.  \nFridge ka temperature **2–6 °C** par rakhein.",
+    "input_tokens": 780,
+    "output_tokens": 129,
+    "latency_s": 1.04,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-20b",
+    "retrieved_kb_ids": [
+      "12_cold_brew_concentrate_care",
+      "13_equipment_care_and_troubleshooting",
+      "01_storage"
+    ]
+  },
+  {
+    "question": "Mera order abhi tak aaya nahi—kitne din me deliver hota hai aur status kaise check karoon?",
+    "answer": "I'd be happy to help check your order! Daily Brew orders ship in 1–2 business days and deliver in 3–7 business days depending on PIN code. Please share your order number (e.g., DB10231), and I will hand your request right over to our support team.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "strategy_used": "skip_llm_order_status",
+    "retrieval_mode": "rule_based",
+    "model_used": "none",
+    "retrieved_kb_ids": [
+      "04_orders"
+    ]
+  },
+  {
+    "question": "Do you have an offline Daily Brew cafe in Pune Koregaon Park, and what are its dine-in hours?",
+    "answer": "I’m not sure about that. I can connect you to our support team to get the latest info on any offline Daily Brew locations and their hours.",
+    "input_tokens": 939,
+    "output_tokens": 141,
+    "latency_s": 0.75,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-20b",
+    "retrieved_kb_ids": [
+      "12_cold_brew_concentrate_care",
+      "07_returns_refunds_and_cancellations",
+      "13_equipment_care_and_troubleshooting"
+    ]
+  },
+  {
+    "question": "What was Daily Brew's exact net profit in FY 2024-25 and who is your Chief Roasting Officer?",
+    "answer": "I’m not sure about the net profit figures or the name of the Chief Roasting Officer. I can connect you to our support team for that information.",
+    "input_tokens": 799,
+    "output_tokens": 145,
+    "latency_s": 0.95,
+    "strategy_used": "bm25_fallback_routed",
+    "retrieval_mode": "bm25_fallback",
+    "model_used": "openai/gpt-oss-20b",
+    "retrieved_kb_ids": [
+      "12_cold_brew_concentrate_care",
+      "17_sustainability_and_sourcing",
+      "06_shipping_fees_and_tracking"
+    ]
+  }
+]

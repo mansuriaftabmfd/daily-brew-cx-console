@@ -1,6 +1,8 @@
 """FastAPI application entry point."""
 
 import logging
+from collections.abc import AsyncGenerator
+from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
@@ -10,6 +12,8 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from app.api.v1.router import api_router
 from app.core.config import get_settings
+from app.db.session import SessionLocal, init_db
+from app.repositories.order_repository import OrderRepository, TicketRepository
 from app.schemas.health import ErrorResponse
 
 settings = get_settings()
@@ -21,6 +25,26 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 
+@asynccontextmanager
+async def lifespan(_app: FastAPI) -> AsyncGenerator[None, None]:
+    """Initialize SQLite tables and seed orders/tickets CSVs when empty."""
+    init_db()
+    with SessionLocal() as db:
+        seeded_orders = OrderRepository(db).seed_from_csv_if_empty(
+            settings.data_dir / "orders.csv"
+        )
+        seeded_tickets = TicketRepository(db).seed_from_csv_if_empty(
+            settings.data_dir / "tickets.csv"
+        )
+    if seeded_orders or seeded_tickets:
+        logger.info(
+            "Seeded SQLite database | orders=%d | tickets=%d",
+            seeded_orders,
+            seeded_tickets,
+        )
+    yield
+
+
 def create_app() -> FastAPI:
     """Construct and configure the FastAPI application instance."""
     application = FastAPI(
@@ -30,6 +54,7 @@ def create_app() -> FastAPI:
         docs_url="/docs",
         redoc_url="/redoc",
         openapi_url="/openapi.json",
+        lifespan=lifespan,
     )
 
     application.add_middleware(

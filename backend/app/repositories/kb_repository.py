@@ -26,11 +26,13 @@ class KnowledgeBaseRepository:
         return self._kb_dir
 
     def load_all(self) -> list[KBDocument]:
-        """Read all Markdown KB documents sorted by filename."""
+        """Read all Markdown KB files in kb_dir (explicitly skipping directories)."""
         if not self._kb_dir.exists():
             raise FileNotFoundError(f"Knowledge base directory not found: {self._kb_dir}")
 
-        markdown_files = sorted(self._kb_dir.glob("*.md"))
+        markdown_files = sorted(
+            path for path in self._kb_dir.glob("*.md") if path.is_file()
+        )
         if not markdown_files:
             raise FileNotFoundError(f"No Markdown KB files found in: {self._kb_dir}")
 

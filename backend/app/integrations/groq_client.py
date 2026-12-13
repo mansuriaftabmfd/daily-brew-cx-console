@@ -61,14 +61,20 @@ class GroqLLMClient:
             self._client = Groq(api_key=self._api_key, timeout=self._timeout_seconds)
         return self._client
 
-    def generate(self, system_prompt: str, user_prompt: str) -> LLMGenerationResult:
+    def generate(
+        self,
+        system_prompt: str,
+        user_prompt: str,
+        model_override: str | None = None,
+    ) -> LLMGenerationResult:
         """Send a chat completion request to Groq and measure latency and tokens."""
         client = self._get_client()
+        target_model = (model_override or self._model).strip()
         start_time = time.perf_counter()
 
         try:
             response = client.chat.completions.create(
-                model=self._model,
+                model=target_model,
                 messages=[
                     {"role": "system", "content": system_prompt},
                     {"role": "user", "content": user_prompt},
@@ -96,7 +102,7 @@ class GroqLLMClient:
 
         logger.info(
             "Groq completion finished | model=%s | prompt_tokens=%d | completion_tokens=%d | latency_ms=%.2f",
-            self._model,
+            target_model,
             prompt_tokens,
             completion_tokens,
             latency_ms,
@@ -104,7 +110,7 @@ class GroqLLMClient:
 
         return LLMGenerationResult(
             content=message_content,
-            model=response.model or self._model,
+            model=response.model or target_model,
             prompt_tokens=prompt_tokens,
             completion_tokens=completion_tokens,
             total_tokens=total_tokens,

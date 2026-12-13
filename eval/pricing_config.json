@@ -1,0 +1,17 @@
+{
+  "pricing_as_of_date": "2026-12-13",
+  "exchange_rate_as_of_date": "2026-12-13",
+  "usd_to_inr_rate": 92.36,
+  "pricing_source": "https://groq.com/pricing/",
+  "fx_source": "USD/INR market rate Dec 13, 2026",
+  "models_usd_per_million_tokens": {
+    "openai/gpt-oss-120b": {
+      "input": 0.33,
+      "output": 0.71
+    },
+    "openai/gpt-oss-20b": {
+      "input": 0.17,
+      "output": 0.36
+    }
+  }
+}

@@ -1,13 +1,8 @@
-# Customer Support Hours, SLAs, and Escalations
+# Customer Support Hours, SLAs, and Escalations (`kb-016`)
 
-- **Category:** Additional KB (16)
-- **Support Hours:** Monday to Saturday, **9:00 AM to 8:00 PM IST** (closed on Sundays and national holidays).
-- **Support Channels:**
-  - Email: support@dailybrew.in
-  - In-console / Web Chat: Available during support hours.
-- **Response SLAs:**
-  - First response on live chat / urgent damaged-order tickets: within **2 business hours**.
-  - Standard email inquiries: within **24 business hours**.
-- **Escalation & Angry / Urgent Customer Handling:**
-  - Customers facing repeated delivery delays, missing refunds past 7 business days, or unresolved quality complaints may request escalation to a **Senior CX Specialist**, who reviews and responds within **4 business hours** during support hours.
-  - Agents must remain calm, empathetic, apologize clearly for any inconvenience, avoid defensive language, and provide concrete next steps using the customer's Order ID.
+- **ID:** `kb-016`
+- **Topic:** customer-support
+- **Support Hours:** Monday to Saturday, **9:00 AM to 8:00 PM IST** (closed Sundays and public holidays).
+- **Contact:** Email `support@dailybrew.in` or use the in-console support chat during support hours.
+- **Response SLAs:** Urgent/damaged-order tickets receive a first response within **2 business hours**; standard emails within **24 business hours**.
+- **Order-Status & Angry Customer Protocol:** Consistent with `kb-004`, for any order-status request ask for the **order number** and hand over to the support team. Stay calm, apologize sincerely for delays, avoid defensive language, and escalate delayed/unresolved issues to a **Senior CX Specialist** (4-business-hour SLA).

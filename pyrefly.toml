@@ -1,0 +1,7 @@
+search-path = [".", "backend"]
+python-interpreter-path = "backend/.venv/Scripts/python.exe"
+project-excludes = [
+  "backend/.venv/**",
+  "frontend/node_modules/**",
+  "frontend/.next/**",
+]

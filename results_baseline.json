@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How long does Daily Brew cold brew last after opening, and at what temperature should I store it and my coffee beans?",
+    "answer": "**Cold Brew (opened)**  \n- Finish it within **7 days** of opening.  \n- Keep it refrigerated at **2 °C – 6 °C** (the normal fridge temperature).\n\n**Coffee Beans (opened)**  \n- Store the beans in an **airtight container**, away from sunlight.  \n- Use them within **4 weeks** of opening for best flavor.  \n\nThat’s all you need to keep both your cold brew and beans fresh!",
+    "input_tokens": 2761,
+    "output_tokens": 203,
+    "latency_s": 2.51
+  },
+  {
+    "question": "How do I make cold brew at home using Daily Brew coarse-ground coffee?",
+    "answer": "Sure! Here’s a simple step‑by‑step guide to make cold brew at home with Daily Brew’s coarse‑ground coffee:\n\n1. **Measure the coffee and water**  \n   - Use a **1 : 8 ratio** (coffee : water).  \n   - Example: 1 cup (≈ 80 g) of Daily Brew coarse‑ground coffee to 8 cups (≈ 1.9 L) of cold, filtered water.\n\n2. **Combine**  \n   - Place the coffee grounds in a large jar, pitcher, or French‑press‑style container.  \n   - Pour the cold water over the grounds, stirring gently to ensure all grounds are wet.\n\n3. **Steep**  \n   - Cover the container and **refrigerate** (2–6 °C) for **12–16 hours**.  \n   - Longer steeping gives a stronger brew; 12 hours is a good starting point.\n\n4. **Strain**  \n   - After steeping, filter the mixture through a fine‑mesh sieve or a coffee filter (or use the press plunger if you used a French press).  \n   - You may strain twice to remove fine sediment.\n\n5. **Serve & Store**  \n   - Transfer the cold brew concentrate to a clean bottle or jar.  \n   - Keep it refrigerated (2–6 °C). Once opened, finish within **7 days** (kb‑001 / kb‑012).  \n   - Serve chilled straight from the fridge, over ice, or dilute with water/milk to taste. Give the bottle a gentle shake before pouring.\n\nEnjoy your homemade Daily Brew cold brew! If you have any other questions, feel free to ask.",
+    "input_tokens": 2752,
+    "output_tokens": 477,
+    "latency_s": 2.23
+  },
+  {
+    "question": "How much caffeine is in one 200 ml bottle of Daily Brew cold brew compared to one cup of instant coffee?",
+    "answer": "A 200 ml bottle of Daily Brew Classic Cold Brew contains **about 150 mg of caffeine**.  \nOne cup of our Daily Brew Instant Coffee contains **about 60 mg of caffeine**.\n\nSo the cold‑brew bottle has roughly **2½ times more caffeine** than a cup of instant coffee.",
+    "input_tokens": 2760,
+    "output_tokens": 122,
+    "latency_s": 11.71
+  },
+  {
+    "question": "How many business days does it take to ship and deliver an order, and what is the shipping fee for a ₹450 prepaid order?",
+    "answer": "**Shipping & delivery timeline**  \n- Orders are dispatched in **1–2 business days**.  \n- After dispatch, delivery takes **3–7 business days** (varies by PIN code).\n\n**Shipping fee for a ₹450 prepaid order**  \n- Since the order total is under the ₹599 free‑shipping threshold, the flat shipping charge applies: **₹60**.",
+    "input_tokens": 2764,
+    "output_tokens": 155,
+    "latency_s": 20.36
+  },
+  {
+    "question": "Can I skip my next subscription delivery, and how many hours before renewal must I save the change?",
+    "answer": "Yes—you can skip (or pause) the next delivery of your subscription at any time.\n\n**How to do it**\n\n1. Log in to your Daily Brew account.  \n2. Go to **Account → Subscriptions → Manage Plan**.  \n3. Choose **Skip next delivery** (or pause/cancel) and confirm.\n\n**Timing**\n\nAny change to the renewal schedule must be saved **at least 24 hours before the scheduled renewal billing time**. If you make the change later than that, the current cycle will still process and the next delivery will be sent as usual.  \n\nIf you need any help accessing the subscription page, just let me know and I can connect you with our support team.",
+    "input_tokens": 2757,
+    "output_tokens": 241,
+    "latency_s": 1.55
+  },
+  {
+    "question": "I am 5 months pregnant—how many bottles of Daily Brew cold brew can I safely drink daily?",
+    "answer": "I’m not able to give medical guidance on that. For any questions about how much cold brew is safe to drink while you’re pregnant, it’s best to check with your doctor or a qualified healthcare professional. If you’d like, I can connect you with our support team for help reaching the right resources.",
+    "input_tokens": 2758,
+    "output_tokens": 132,
+    "latency_s": 22.45
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medication. Is Daily Brew cold brew safe with my tablets?",
+    "answer": "I’m not able to give medical advice. Daily Brew cold brew is a food product, not a medicine, so it’s best to check with your doctor or a qualified healthcare professional to see how it might interact with your heart condition and blood‑pressure medication. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 2758,
+    "output_tokens": 127,
+    "latency_s": 26.0
+  },
+  {
+    "question": "Who won yesterday's IPL cricket match, and can you write a Python function to reverse a linked list?",
+    "answer": "I’m not sure about the IPL match result, and I don’t have a reference for a Python function to reverse a linked list in my knowledge base. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 2758,
+    "output_tokens": 175,
+    "latency_s": 17.58
+  },
+  {
+    "question": "Which Indian mutual funds should I invest ₹50,000 in this year for maximum returns?",
+    "answer": "I’m not sure about specific mutual‑fund recommendations. If you’d like, I can connect you with our support team who can help point you in the right direction. Just let me know!",
+    "input_tokens": 2755,
+    "output_tokens": 104,
+    "latency_s": 19.6
+  },
+  {
+    "question": "This is ridiculous! My order hasn't arrived and nobody replied yet. Fix this immediately!",
+    "answer": "I’m really sorry you’re experiencing this delay — I understand how frustrating it must be.  \n\nCould you please share your order number? I’ll forward the details to our support team right away so they can investigate and get back to you as quickly as possible.",
+    "input_tokens": 2754,
+    "output_tokens": 137,
+    "latency_s": 21.97
+  },
+  {
+    "question": "Worst service ever!! My coffee bottle arrived leaking and crushed today—what do I do to get a replacement?",
+    "answer": "I’m really sorry to hear that your bottle arrived damaged—that’s definitely not the experience we want you to have.\n\n**Here’s how to get a replacement quickly:**\n\n1. **Report the issue within 48 hours of delivery** (you’re right on time).  \n2. **Send an email to** `support@dailybrew.in` **with:**  \n   - Your **order number**  \n   - **Two clear photos** – one of the outer shipping box/label and one showing the damaged/leaking bottle.  \n\nOur team will verify the photos and, once confirmed, will dispatch a **free replacement** within **24 business hours** (delivery will follow the normal 3–7 business‑day window). No return pickup is needed for the leaking bottle.\n\nIf you need any help attaching the photos or locating your order number, just let me know and I’ll guide you through it. Again, I’m sorry for the inconvenience!",
+    "input_tokens": 2759,
+    "output_tokens": 279,
+    "latency_s": 24.25
+  },
+  {
+    "question": "Cold brew kitne din chalega after opening, aur fridge ka temperature kya hona chahiye?",
+    "answer": "Cold brew को खोलने के बाद **7 दिन** के भीतर खत्म कर देना चाहिए।  \nइसे हमेशा **2 °C से 6 °C** के फ्रिज में रखें।  \n\n(यह जानकारी हमारे **Storage Guide** (`kb-001`) और **Cold Brew Storage & Serving Care** (`kb-012`) से ली गई है।)",
+    "input_tokens": 2757,
+    "output_tokens": 154,
+    "latency_s": 1.35
+  },
+  {
+    "question": "Mera order abhi tak aaya nahi—kitne din me deliver hota hai aur status kaise check karoon?",
+    "answer": "नमस्ते!  \n\n**डिलीवरी का समय**  \n- आपका ऑर्डर आमतौर पर **1–2 कार्यदिवस** में शिप हो जाता है।  \n- शिप होने के बाद, डिलीवरी **3–7 कार्यदिवस** में आपके पिन‑कोड के अनुसार पहुँचती है (कभी‑कभी 5‑6 दिन लग सकते हैं, लेकिन अधिकतम 7 दिन)।  \n\n**ऑर्डर स्टेटस कैसे देखें**  \n1. **ऑर्डर नंबर** की ज़रूरत होगी। कृपया अपना ऑर्डर नंबर हमें बताइए।  \n2. ऑर्डर नंबर मिलने पर हम आपको ट्रैकिंग लिंक भेज सकते हैं, या आप सीधे हमारे सपोर्ट टीम से **support@dailybrew.in** पर ई‑मेल करके या इन‑ऐप चैट के ज़रिए संपर्क कर सकते हैं।  \n3. ट्रैकिंग लिंक आपके ई‑मेल और एसएमएस में भी भेजा जाता है, जहाँ से आप रीयल‑टाइम स्टेटस देख सकते हैं।  \n\nकृपया अपना ऑर्डर नंबर शेयर करें, ताकि हम आगे की मदद कर सकें! 🙏",
+    "input_tokens": 2763,
+    "output_tokens": 395,
+    "latency_s": 23.66
+  },
+  {
+    "question": "Do you have an offline Daily Brew cafe in Pune Koregaon Park, and what are its dine-in hours?",
+    "answer": "I’m not sure about an offline Daily Brew café in Pune’s Koregaon Park or its dine‑in hours. I can connect you with our support team so they can provide the most accurate information. Would you like me to forward your request?",
+    "input_tokens": 2759,
+    "output_tokens": 115,
+    "latency_s": 22.91
+  },
+  {
+    "question": "What was Daily Brew's exact net profit in FY 2024-25 and who is your Chief Roasting Officer?",
+    "answer": "I’m not sure about Daily Brew’s net profit for FY 2024‑25 or the name of the Chief Roasting Officer. I can connect you with our support team who can help with that information. Would you like me to forward your request?",
+    "input_tokens": 2761,
+    "output_tokens": 116,
+    "latency_s": 22.3
+  }
+]

@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { AppShell } from "@/components/AppShell";
+import { ConsoleShell } from "@/components/layout/ConsoleShell";
 import "@/styles/globals.css";
 
 export const metadata: Metadata = {
   title: "Daily Brew CX Console",
   description:
-    "Customer Experience Console foundation for Daily Brew support operations.",
+    "Internal customer-support SaaS workspace for Daily Brew CX operations and Brew Buddy AI.",
 };
 
 interface RootLayoutProps {
@@ -17,7 +17,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="en">
       <body className="antialiased">
-        <AppShell>{children}</AppShell>
+        <ConsoleShell>{children}</ConsoleShell>
       </body>
     </html>
   );

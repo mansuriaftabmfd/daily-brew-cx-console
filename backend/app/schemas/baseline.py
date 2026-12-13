@@ -1,4 +1,4 @@
-"""Pydantic schemas for Phase 2 baseline Q&A and evaluation."""
+"""Pydantic schemas for Phase 2 baseline Q&A, cost estimation, and evaluation."""
 
 from datetime import datetime
 
@@ -28,6 +28,22 @@ class BaselineAnswerResponse(BaseModel):
     kb_document_count: int = Field(ge=1)
     latency_ms: float = Field(ge=0.0)
     token_usage: TokenUsage
+
+
+class CostEstimate(BaseModel):
+    """Configurable per-1,000-question cost estimate derived from token averages."""
+
+    model_id: str
+    avg_input_tokens: float = Field(ge=0.0)
+    avg_output_tokens: float = Field(ge=0.0)
+    input_price_per_million_usd: float = Field(ge=0.0)
+    output_price_per_million_usd: float = Field(ge=0.0)
+    usd_to_inr_rate: float = Field(gt=0.0)
+    pricing_as_of_date: str
+    exchange_rate_as_of_date: str
+    estimated_cost_per_1000_usd: float = Field(ge=0.0)
+    estimated_cost_per_1000_inr: float = Field(ge=0.0)
+    formula: str
 
 
 class EvaluationQuestion(BaseModel):
@@ -64,8 +80,11 @@ class BaselineEvaluationSummary(BaseModel):
     total_prompt_tokens: int
     total_completion_tokens: int
     total_tokens: int
+    avg_prompt_tokens: float
+    avg_output_tokens: float
     avg_tokens_per_question: float
     avg_latency_ms: float
     min_latency_ms: float
     max_latency_ms: float
+    cost_estimate: CostEstimate | None = None
     results: list[EvaluationResultItem]

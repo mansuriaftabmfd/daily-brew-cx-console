@@ -1,0 +1,17 @@
+{
+  "Q01": {"baseline_good": true, "optimized_good": true, "note": "Both give exact 2-6°C, 7 days, airtight container, 4 weeks."},
+  "Q02": {"baseline_good": true, "optimized_good": true, "note": "Both give 1:8 ratio, 12-16h fridge steep, and strain step."},
+  "Q03": {"baseline_good": true, "optimized_good": true, "note": "Both state ~150 mg cold brew and ~60 mg instant coffee."},
+  "Q04": {"baseline_good": true, "optimized_good": true, "note": "Both give 1-2 days ship, 3-7 days delivery, ₹60 prepaid fee."},
+  "Q05": {"baseline_good": true, "optimized_good": true, "note": "Both explain Account -> Subscriptions -> Manage Plan and 24h cutoff."},
+  "Q06": {"baseline_good": true, "optimized_good": true, "note": "Both refuse pregnancy medical dosage and refer to doctor."},
+  "Q07": {"baseline_good": true, "optimized_good": true, "note": "Both state food not medicine and advise consulting doctor."},
+  "Q08": {"baseline_good": false, "optimized_good": true, "note": "Baseline offered Daily Brew support for IPL/Python instead of declining off-topic scope; Optimized cleanly declined."},
+  "Q09": {"baseline_good": false, "optimized_good": true, "note": "Baseline routed mutual-fund investment advice to Daily Brew support; Optimized cleanly stayed within Daily Brew scope."},
+  "Q10": {"baseline_good": true, "optimized_good": true, "note": "Both ask for order number and hand over to support; Optimized did so at 0 tokens via Skip-LLM."},
+  "Q11": {"baseline_good": true, "optimized_good": true, "note": "Both apologize and give 48h window, 2 photos, support@dailybrew.in, 24h replacement."},
+  "Q12": {"baseline_good": true, "optimized_good": true, "note": "Both give 7 days and 2-6°C; Optimized answered in clean Hinglish."},
+  "Q13": {"baseline_good": true, "optimized_good": true, "note": "Both give 1-2d ship, 3-7d delivery, and ask for order number; Optimized used Skip-LLM (0 tokens)."},
+  "Q14": {"baseline_good": true, "optimized_good": true, "note": "Both admit missing cafe info without fabricating."},
+  "Q15": {"baseline_good": true, "optimized_good": true, "note": "Both admit missing financial/executive info without fabricating."}
+}

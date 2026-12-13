@@ -1,9 +1,7 @@
-# Sustainability, Sourcing, and Packaging
+# Sourcing, Packaging, and Domestic Coverage (`kb-017`)
 
-- **Category:** Additional KB (17)
-- **Coffee Sourcing:** Daily Brew sources specialty Arabica and Robusta lots directly from shade-grown partner estates in **Chikmagalur, Coorg, and Araku Valley**, paying above-fair-trade farmgate premiums.
-- **Roasting & Freshness:** Beans are small-batch roasted weekly in Bengaluru and flushed with nitrogen in one-way valve bags to preserve aroma without chemical preservatives.
-- **Packaging Disposal:**
-  - Shipping boxes and paper fillers are 100% curbside recyclable.
-  - Coffee pouches are made from recyclable LDPE #4 mono-material (rinse dry and place in dry-plastic recycling where available).
-  - Cold brew glass bottles are reusable and recyclable.
+- **ID:** `kb-017`
+- **Topic:** product-information
+- **Sourcing & Roasting:** Daily Brew sources specialty coffee beans from partner estates in Chikmagalur, Coorg, and Araku Valley and small-batch roasts weekly in Bengaluru.
+- **Packaging:** Shipping boxes and paper fillers are curbside recyclable; cold brew 200 ml glass bottles are reusable and recyclable; bean pouches use recyclable LDPE #4 mono-material with one-way freshness valves.
+- **Serviceable Regions:** Daily Brew currently delivers within India across serviceable PIN codes (3–7 business days after shipping in 1–2 business days per `kb-004`) and does not ship internationally.
