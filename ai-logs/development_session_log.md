@@ -32,3 +32,9 @@ This log records the key prompts, architectural decisions, verification runs, an
 - Executed all 15 questions in `eval/questions.txt` against live Groq API:
   - **Baseline (`openai/gpt-oss-120b`, Full KB):** `2758.4` avg input tokens, `195.47` avg output tokens, `₹96.89 / 1k Qs`, `16.03s` avg latency, `13/15` good (`Q08` & `Q09` off-topic answers routed non-coffee requests to support).
   - **Optimized (`OptimizedBrewBuddyService`):** `702.6` avg input tokens (`-74.5%`), `140.8` avg output tokens, `₹19.16 / 1k Qs` (`-80.2%`), `1.98s` avg latency, `15/15` good.
+
+---
+
+## Phase 5: UX Polish & Final Submission Alignment (`2026-12-14`)
+- **Mistake Caught #6 (Brew Buddy Navigation Reset & Unbounded Chat Height):** In the Next.js console, keeping Brew Buddy threads inside local component state erased conversations when switching routes, and an unbounded chat card pushed the full page downward instead of scrolling internally. Fixed by lifting `chatThreads`, `activeChatThreadId`, and `chatMode` into `ConsoleContext` (backed by `sessionStorage`) and adding a bounded `overflow-y-auto` scroll area with auto-scroll in `BrewBuddyWorkspace.tsx`.
+- **Submission Consistency Check:** Aligned `README.md`, `.env.example`, `backend/.env.example`, and `eval/comparison_report.md` so documented Groq model IDs, CORS origins, and the 5-column Part B comparison table match the actual measured benchmark runs.

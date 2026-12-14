@@ -33,7 +33,7 @@ Copy-Item .env.example .env.local
 npm install
 npm run dev
 ```
-- Open `http://127.0.0.1:3000` for the **Orders & Tickets Console** and **Brew Buddy AI & Health** workspace.
+- Open `http://127.0.0.1:3000` for the **Overview Dashboard**, **Brew Buddy AI**, **Order Management**, **Support Tickets**, and **AI Evaluation** workspace.
 
 ### 3. Run Tests & Linters
 ```powershell
@@ -54,7 +54,7 @@ npm run build
 ### Cost Optimizations Implemented (`OptimizedBrewBuddyService`)
 1. **Top-3 Hybrid Retrieval (Qdrant Dense + BM25 + RRF):** Sends only the 3 most relevant KB entries from `kb/` instead of stuffing all 17 KB documents into every prompt (gracefully falls back to BM25 if local Ollama is offline).
 2. **Skip-LLM Order-Status Fast Path:** Detects personal order-status tracking queries and returns the KB-004 support handover reply immediately (`0` LLM tokens).
-3. **Model Routing:** Routes routine single-topic questions to `llama-3.1-8b-instant` and sensitive/complex questions (medical, angry escalation) to `llama-3.3-70b-versatile`.
+3. **Model Routing:** Routes routine single-topic questions to the configured fast model (`GROQ_FAST_MODEL`, benchmarked on `openai/gpt-oss-20b`) and sensitive/complex questions (medical, angry escalation) to the larger model (`GROQ_MODEL`, benchmarked on `openai/gpt-oss-120b`).
 4. **Normalized Query Cache:** Caches repeated or near-identical questions (`0` LLM tokens on repeat).
 
 ### Benchmark Commands & Results Table
@@ -75,7 +75,7 @@ $$\text{Est. cost per 1,000 questions (₹)} = \frac{1000}{1{,}000{,}000} \times
 | Baseline (`baseline.py`, `gpt-oss-120b`) | 2758.4 | 195.47 | ₹96.89 | 16.03 | 13 / 15 |
 | Optimized (`OptimizedBrewBuddyService`) | 702.6 | 140.80 | ₹19.16 | 1.98 | 15 / 15 |
 
-**Measured Savings:** **74.5% input token reduction**, **80.2% cost reduction per 1,000 questions**, and **8× lower average latency** (`16.03s -> 1.98s`), while improving off-topic refusal accuracy (`13/15 -> 15/15`). *(Detailed responses and grades live in `eval/baseline_report.md`, `results_optimized.json`, and `eval/evaluation_grades.json`.)*
+**Measured Savings:** **74.5% input token reduction**, **80.2% cost reduction per 1,000 questions**, and **8× lower average latency** (`16.03s -> 1.98s`), while improving off-topic refusal accuracy (`13/15 -> 15/15`). *(Detailed responses, grades, and comparison summary live in `eval/baseline_report.md`, `eval/comparison_report.md`, `results_optimized.json`, and `eval/evaluation_grades.json`.)*
 
 ### Bonus: Multi-Country Launch (Dubai / UAE) Without Copy-Pasting
 To support Dubai alongside India without duplicating prompts or code:
